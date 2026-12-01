@@ -55,8 +55,8 @@ for (var i = 0; i < array_length(arrows); i++) {
 		var col = (arrow[$"missed"] ?? false) ? make_colour_rgb(colour_get_red(arrow_colors[arrow.dir])/2,colour_get_green(arrow_colors[arrow.dir])/2,colour_get_blue(arrow_colors[arrow.dir])/2) : arrow_colors[arrow.dir]
 		if !(arrow[$"hit"] ?? false) draw_sprite_ext(spr_arrow,0,(arrow.side == sides.player ^^ global.right_side) ? (640/4-32-64+64*arrow.dir) : (640*3/4-32-64+64*arrow.dir),yy-(global.downscroll*2-1)*arrow.distance*pixels_per_second,1,1,angle,col,1)
 		if (struct_exists(arrow,"length")) {
-			if !(arrow[$"hit"] ?? false) draw_sprite_ext(spr_arrow_trail,0,(arrow.side == sides.player ^^ global.right_side) ? (640/4-32-64+64*arrow.dir) : (640*3/4-32-64+64*arrow.dir),yy-(global.downscroll*2-1)*arrow.distance*pixels_per_second,1,arrow.length*pixels_per_second/32,angle,col,1)
-			else draw_sprite_ext(spr_arrow_trail,0,(arrow.side == sides.player ^^ global.right_side) ? (640/4-32-64+64*arrow.dir) : (640*3/4-32-64+64*arrow.dir),yy,1,(arrow.length+clamp(arrow.distance,-arrow.length,0))*pixels_per_second/32,angle,col,1)
+			if !(arrow[$"hit"] ?? false) draw_sprite_ext(spr_arrow_trail,0,(arrow.side == sides.player ^^ global.right_side) ? (640/4-32-64+64*arrow.dir) : (640*3/4-32-64+64*arrow.dir),yy-(global.downscroll*2-1)*arrow.distance*pixels_per_second,1,arrow.length*pixels_per_second/32,0,col,1)
+			else draw_sprite_ext(spr_arrow_trail,0,(arrow.side == sides.player ^^ global.right_side) ? (640/4-32-64+64*arrow.dir) : (640*3/4-32-64+64*arrow.dir),yy,1,(arrow.length+clamp(arrow.distance,-arrow.length,0))*pixels_per_second/32,0,col,1)
 		}
 	}
 }

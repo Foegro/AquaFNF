@@ -27,6 +27,18 @@ if (note_editor) {
 	draw_sprite_ext(playing ? spr_pause : spr_play,0,320,480/2+32,0.5,0.5,0,c_white,1)
 	draw_rectangle(320-24,480/2+32-24,320+24,480/2+32+24,true)
 	
+	draw_sprite_ext(spr_help,0,320,480/2+32+64,0.5,0.5,0,c_white,1)
+	draw_rectangle(320-24,480/2+32-24+64,320+24,480/2+32+24+64,true)
+	
+	draw_sprite_ext(spr_back,0,320,480/2+32+64*2,0.5,0.5,0,c_white,1)
+	draw_rectangle(320-24,480/2+32-24+64*2,320+24,480/2+32+24+64*2,true)
+	
+	var arrow_colors = [
+		make_colour_rgb(93,36,200),
+		make_colour_rgb(70,83,245),
+		make_colour_rgb(50,160,222),
+		make_colour_rgb(147,60,188),
+	]
 	var plr_surf = surface_create(64*4,480-96)
 	surface_set_target(plr_surf)
 	draw_line(1,0,0,480-96)
@@ -40,6 +52,27 @@ if (note_editor) {
 		draw_line(0,i,64*4,i)
 	}
 	draw_set_alpha(1)
+	for (var i = 0; i < array_length(global.edit_song.notes); i++) {
+		var arrow = global.edit_song.notes[i]
+		if (arrow.side == sides.enemy) continue
+		var angle
+		switch (arrow.dir) {
+			case dirs.left:
+				angle = 180
+				break
+			case dirs.down:
+				angle = 270
+				break
+			case dirs.up:
+				angle = 90
+				break
+			case dirs.right:
+				angle = 0
+				break
+		}
+		if ((arrow[$"length"] ?? 0) != 0) draw_sprite_ext(spr_arrow_trail,0,32+64*arrow.dir,arrow.distance*global.edit_song.note_speed-scroll,1,arrow.length*global.edit_song.note_speed/64,0,arrow_colors[arrow.dir],1)
+		draw_sprite_ext(spr_arrow,0,32+64*arrow.dir,arrow.distance*global.edit_song.note_speed-scroll,1,1,angle,arrow_colors[arrow.dir],1)
+	}
 	surface_reset_target()
 	draw_surface(plr_surf,640/4-32-64-32,96)
 	surface_free(plr_surf)
@@ -56,6 +89,27 @@ if (note_editor) {
 		draw_line(0,i,64*4,i)
 	}
 	draw_set_alpha(1)
+	for (var i = 0; i < array_length(global.edit_song.notes); i++) {
+		var arrow = global.edit_song.notes[i]
+		if (arrow.side == sides.player) continue
+		var angle
+		switch (arrow.dir) {
+			case dirs.left:
+				angle = 180
+				break
+			case dirs.down:
+				angle = 270
+				break
+			case dirs.up:
+				angle = 90
+				break
+			case dirs.right:
+				angle = 0
+				break
+		}
+		if ((arrow[$"length"] ?? 0) != 0) draw_sprite_ext(spr_arrow_trail,0,32+64*arrow.dir,arrow.distance*global.edit_song.note_speed-scroll,1,arrow.length*global.edit_song.note_speed/64,0,arrow_colors[arrow.dir],1)
+		draw_sprite_ext(spr_arrow,0,32+64*arrow.dir,arrow.distance*global.edit_song.note_speed-scroll,1,1,angle,arrow_colors[arrow.dir],1)
+	}
 	surface_reset_target()
 	draw_surface(enemy_surf,640*3/4-32-64-32,96)
 	surface_free(enemy_surf)
@@ -72,5 +126,7 @@ if (note_editor) {
 	draw_text(32+8,480*2/3-16,$"Note speed: {global.edit_song.note_speed}")
 	draw_rectangle(16,480*2/3+16-8,32,480*2/3+16+8,true)
 	draw_text(32+8,480*2/3+16,"Note Editor")
+	draw_rectangle(16,480*2/3+16+32-8,32,480*2/3+16+32+8,true)
+	draw_text(32+8,480*2/3+16+32,"Back")
 	draw_set_valign(fa_top)
 }

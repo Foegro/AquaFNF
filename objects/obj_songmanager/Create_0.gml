@@ -5,7 +5,7 @@ arrow_colors = [
 	make_colour_rgb(147,60,188),
 ]
 
-pixels_per_second = 64*3
+pixels_per_second = global.song.note_speed
 hp = 50
 visual_hp = 50
 current_score = 0
@@ -38,46 +38,13 @@ enum dirs {
 	right
 }
 
-arrows = [
-	{
-		side: sides.enemy,
-		dir: dirs.left,
-		distance: 5
-	},
-	{
-		side: sides.enemy,
-		dir: dirs.down,
-		distance: 6
-	},
-	{
-		side: sides.enemy,
-		dir: dirs.up,
-		distance: 7
-	},
-	{
-		side: sides.enemy,
-		dir: dirs.right,
-		distance: 8
-	},
-	{
-		side: sides.player,
-		dir: dirs.left,
-		distance: 9
-	},
-	{
-		side: sides.player,
-		dir: dirs.down,
-		distance: 10
-	},
-	{
-		side: sides.player,
-		dir: dirs.up,
-		distance: 11
-	},
-	{
-		side: sides.player,
-		dir: dirs.right,
-		distance: 12,
-		length: 1,
-	},
-]
+arrows = variable_clone(global.song.notes)
+if (global.song.song != "") {
+	audio_play_sound(global.song.song,50,false)
+}
+if (global.song.player_voice != "") {
+	audio_play_sound(global.song.player_voice,50,false)
+}
+if (global.song.enemy_voice != "") {
+	audio_play_sound(global.song.enemy_voice,50,false)
+}

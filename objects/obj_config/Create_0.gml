@@ -1,4 +1,5 @@
 global.downscroll = false
 global.right_side = false
 
-get_string_id = noone
+edit_id = noone
+play_id = noone
