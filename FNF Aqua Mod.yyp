@@ -45,6 +45,8 @@
     {"id":{"name":"obj_singer","path":"objects/obj_singer/obj_singer.yy",},},
     {"id":{"name":"obj_song_editor","path":"objects/obj_song_editor/obj_song_editor.yy",},},
     {"id":{"name":"obj_songmanager","path":"objects/obj_songmanager/obj_songmanager.yy",},},
+    {"id":{"name":"pth_downscroll","path":"paths/pth_downscroll/pth_downscroll.yy",},},
+    {"id":{"name":"pth_upscroll","path":"paths/pth_upscroll/pth_upscroll.yy",},},
     {"id":{"name":"rm_init","path":"rooms/rm_init/rm_init.yy",},},
     {"id":{"name":"rm_song_editor","path":"rooms/rm_song_editor/rm_song_editor.yy",},},
     {"id":{"name":"rm_testconfig","path":"rooms/rm_testconfig/rm_testconfig.yy",},},

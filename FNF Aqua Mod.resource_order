@@ -22,6 +22,7 @@
     {"name":"obj_singer","order":2,"path":"objects/obj_singer/obj_singer.yy",},
     {"name":"obj_song_editor","order":3,"path":"objects/obj_song_editor/obj_song_editor.yy",},
     {"name":"obj_songmanager","order":1,"path":"objects/obj_songmanager/obj_songmanager.yy",},
+    {"name":"pth_downscroll","order":1,"path":"paths/pth_downscroll/pth_downscroll.yy",},
     {"name":"rm_song_editor","order":3,"path":"rooms/rm_song_editor/rm_song_editor.yy",},
     {"name":"rm_testconfig","order":1,"path":"rooms/rm_testconfig/rm_testconfig.yy",},
     {"name":"rm_testsong","order":2,"path":"rooms/rm_testsong/rm_testsong.yy",},
