@@ -1,7 +1,7 @@
 if (note_editor) {
 	draw_set_halign(fa_center)
-	draw_text(640/4,8,"Player")
-	draw_text(640*3/4,8,"Enemy")
+	draw_text(640/4,8,text.player)
+	draw_text(640*3/4,8,text.enemy)
 	draw_set_halign(fa_left)
 	var yy = 64
 	draw_sprite_ext(spr_arrow_goal,0,640/4-32-64,yy,1,1,180,c_white,1)
@@ -116,17 +116,17 @@ if (note_editor) {
 } else {
 	draw_set_valign(fa_middle)
 	draw_rectangle(16,480/3-32-8,32,480/3-32+8,true)
-	draw_text(32+8,480/3-32,$"Song: {global.edit_song.song}")
+	draw_text(32+8,480/3-32,string(text.song,global.edit_song.song))
 	draw_rectangle(16,480/3-8,32,480/3+8,true)
-	draw_text(32+8,480/3,$"Player voice: {global.edit_song.player_voice}")
+	draw_text(32+8,480/3,string(text.player_voice,global.edit_song.player_voice))
 	draw_rectangle(16,480/3+32-8,32,480/3+32+8,true)
-	draw_text(32+8,480/3+32,$"Enemy voice: {global.edit_song.enemy_voice}")
+	draw_text(32+8,480/3+32,string(text.enemy_voice,global.edit_song.enemy_voice))
 
 	draw_rectangle(16,480*2/3-16-8,32,480*2/3-16+8,true)
-	draw_text(32+8,480*2/3-16,$"Note speed: {global.edit_song.note_speed}")
+	draw_text(32+8,480*2/3-16,string(text.note_speed,global.edit_song.note_speed))
 	draw_rectangle(16,480*2/3+16-8,32,480*2/3+16+8,true)
-	draw_text(32+8,480*2/3+16,"Note Editor")
+	draw_text(32+8,480*2/3+16,text.note_editor)
 	draw_rectangle(16,480*2/3+16+32-8,32,480*2/3+16+32+8,true)
-	draw_text(32+8,480*2/3+16+32,"Back")
+	draw_text(32+8,480*2/3+16+32,text.back)
 	draw_set_valign(fa_top)
 }

@@ -20,3 +20,20 @@ save = function() {
 	file_text_close(f)
 }
 note_editor = false
+
+text = localize([
+	"place_mode_help",
+	"extend_mode_help",
+	"song_edit",
+	"player_voice_edit",
+	"enemy_voice_edit",
+	"note_speed_edit",
+	"player",
+	"enemy",
+	"song",
+	"player_voice",
+	"enemy_voice",
+	"note_speed",
+	"note_editor",
+	"back",
+])

@@ -39,12 +39,22 @@ enum dirs {
 }
 
 arrows = variable_clone(global.song.notes)
+song = noone
+player_voice = noone
+enemy_voice = noone
 if (global.song.song != "") {
-	audio_play_sound(global.song.song,50,false)
+	song = audio_play_sound(global.song.song,50,false)
 }
 if (global.song.player_voice != "") {
-	audio_play_sound(global.song.player_voice,50,false)
+	player_voice = audio_play_sound(global.song.player_voice,50,false)
 }
 if (global.song.enemy_voice != "") {
-	audio_play_sound(global.song.enemy_voice,50,false)
+	enemy_voice = audio_play_sound(global.song.enemy_voice,50,false)
 }
+
+text = localize([
+	"score",
+	"combo",
+	"accuracy",
+	"misses",
+])

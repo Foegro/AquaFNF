@@ -8,7 +8,7 @@ if (async_load[?"status"]) {
 			break
 		case play_id:
 			if (!file_exists($"songs/{async_load[?"result"]}.json")) {
-				show_message_async("Song not found")
+				show_message_async(text.song_not_found)
 				break
 			}
 			var song_file = $"songs/{async_load[?"result"]}.json"

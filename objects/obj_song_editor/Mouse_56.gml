@@ -69,9 +69,9 @@ if (note_editor) {
 	}
 	if (point_in_rectangle(mouse_x,mouse_y,320-24,480/2+32-24+64,320+24,480/2+32+24+64)) {
 		if (note_mode == note_modes.place) {
-			show_message_async("Place mode:\nLeft Click: Place Note\nRight Click: Delete Note")
+			show_message_async(text.place_mode_help)
 		} else {
-			show_message_async("Extend mode:\nLeft Click: Extend Note\nRight Click: Shorten Note\nHold Shift: Smaller increments")
+			show_message_async(text.extend_mode_help)
 		}
 	}
 	if (point_in_rectangle(mouse_x,mouse_y,320-24,480/2+32-24+64*2,320+24,480/2+32+24+64*2)) {
@@ -79,16 +79,16 @@ if (note_editor) {
 	}
 } else {
 	if (point_in_rectangle(mouse_x,mouse_y,16,480/3-32-8,32,480/3-32+8)) {
-		song_edit_id = get_string_async("Song asset name","")
+		song_edit_id = get_string_async(text.song_edit,"")
 	}
 	if (point_in_rectangle(mouse_x,mouse_y,16,480/3-8,32,480/3+8)) {
-		player_voice_edit_id = get_string_async("Player voice asset name","")
+		player_voice_edit_id = get_string_async(text.player_voice_edit,"")
 	}
 	if (point_in_rectangle(mouse_x,mouse_y,16,480/3+32-8,32,480/3+32+8)) {
-		enemy_voice_edit_id = get_string_async("Enemy voice asset name","")
+		enemy_voice_edit_id = get_string_async(text.enemy_voice_edit,"")
 	}
 	if (point_in_rectangle(mouse_x,mouse_y,16,480*2/3-16-8,32,480*2/3-16+8)) {
-		note_speed_edit_id = get_integer_async("Note speed (pixels per second)",0)
+		note_speed_edit_id = get_integer_async(text.note_speed_edit,0)
 	}
 	if (point_in_rectangle(mouse_x,mouse_y,16,480*2/3+16-8,32,480*2/3+16+8)) {
 		note_editor = true
