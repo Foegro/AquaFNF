@@ -14,3 +14,12 @@ global.sprite_sets = {
 		right: spr_enemy_right,
 	},
 }
+
+ini_open("config.ini")
+global.controls = {
+	left: ini_read_real("Controls","left",ord("A")),
+	down: ini_read_real("Controls","down",ord("S")),
+	up: ini_read_real("Controls","up",ord("W")),
+	right: ini_read_real("Controls","right",ord("D"))
+}
+ini_close()

@@ -12,16 +12,16 @@ for (var i = 0; i < array_length(arrows); i++) {
 		var hit = false
 		switch (arrow.dir) {
 			case dirs.left:
-				if (keyboard_check(vk_left) || keyboard_check(ord("A"))) hit = true
+				if (keyboard_check(global.controls.left)) hit = true
 				break
 			case dirs.down:
-				if (keyboard_check(vk_down) || keyboard_check(ord("S"))) hit = true
+				if (keyboard_check(global.controls.down)) hit = true
 				break
 			case dirs.up:
-				if (keyboard_check(vk_up) || keyboard_check(ord("W"))) hit = true
+				if (keyboard_check(global.controls.up)) hit = true
 				break
 			case dirs.right:
-				if (keyboard_check(vk_right) || keyboard_check(ord("D"))) hit = true
+				if (keyboard_check(global.controls.right)) hit = true
 				break
 		}
 		if ((arrow[$"hit"] ?? false) && !(arrow[$"missed"] ?? false) && arrow.distance > -(arrow[$"length"] ?? 0)) {
@@ -41,16 +41,16 @@ for (var i = 0; i < array_length(arrows); i++) {
 			hit = false
 			switch (arrow.dir) {
 				case dirs.left:
-					if (keyboard_check_pressed(vk_left) || keyboard_check_pressed(ord("A"))) hit = true
+					if (keyboard_check_pressed(global.controls.left)) hit = true
 					break
 				case dirs.down:
-					if (keyboard_check_pressed(vk_down) || keyboard_check_pressed(ord("S"))) hit = true
+					if (keyboard_check_pressed(global.controls.down)) hit = true
 					break
 				case dirs.up:
-					if (keyboard_check_pressed(vk_up) || keyboard_check_pressed(ord("W"))) hit = true
+					if (keyboard_check_pressed(global.controls.up)) hit = true
 					break
 				case dirs.right:
-					if (keyboard_check_pressed(vk_right) || keyboard_check_pressed(ord("D"))) hit = true
+					if (keyboard_check_pressed(global.controls.right)) hit = true
 					break
 			}
 			if (hit) {

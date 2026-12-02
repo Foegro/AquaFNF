@@ -26,6 +26,7 @@
     {"name":"rm_testconfig","order":1,"path":"rooms/rm_testconfig/rm_testconfig.yy",},
     {"name":"rm_testsong","order":2,"path":"rooms/rm_testsong/rm_testsong.yy",},
     {"name":"json_read","order":1,"path":"scripts/json_read/json_read.yy",},
+    {"name":"localize_keybind","order":3,"path":"scripts/localize_keybind/localize_keybind.yy",},
     {"name":"localize","order":2,"path":"scripts/localize/localize.yy",},
     {"name":"spr_arrow_goal","order":2,"path":"sprites/spr_arrow_goal/spr_arrow_goal.yy",},
     {"name":"spr_arrow_trail","order":9,"path":"sprites/spr_arrow_trail/spr_arrow_trail.yy",},

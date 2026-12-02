@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"localize_keybind",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"localize_keybind",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

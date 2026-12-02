@@ -51,6 +51,7 @@
     {"id":{"name":"rm_testsong","path":"rooms/rm_testsong/rm_testsong.yy",},},
     {"id":{"name":"define","path":"scripts/define/define.yy",},},
     {"id":{"name":"json_read","path":"scripts/json_read/json_read.yy",},},
+    {"id":{"name":"localize_keybind","path":"scripts/localize_keybind/localize_keybind.yy",},},
     {"id":{"name":"localize","path":"scripts/localize/localize.yy",},},
     {"id":{"name":"spr_arrow_goal","path":"sprites/spr_arrow_goal/spr_arrow_goal.yy",},},
     {"id":{"name":"spr_arrow_trail","path":"sprites/spr_arrow_trail/spr_arrow_trail.yy",},},
