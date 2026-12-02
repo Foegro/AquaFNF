@@ -15,6 +15,85 @@ global.sprite_sets = {
 	},
 }
 
+global.base_note_pos = {
+	upscroll: {
+		left: {
+			left: {
+				x: 640/4-32-64,
+				y: 64,
+			},
+			down: {
+				x: 640/4-32,
+				y: 64,
+			},
+			up: {
+				x: 640/4+32,
+				y: 64,
+			},
+			right: {
+				x: 640/4+32+64,
+				y: 64,
+			},
+		},
+		right: {
+			left: {
+				x: 640*3/4-32-64,
+				y: 64,
+			},
+			down: {
+				x: 640*3/4-32,
+				y: 64,
+			},
+			up: {
+				x: 640*3/4+32,
+				y: 64,
+			},
+			right: {
+				x: 640*3/4+32+64,
+				y: 64,
+			},
+		}
+	},
+	downscroll: {
+		left: {
+			left: {
+				x: 640/4-32-64,
+				y: 480-64,
+			},
+			down: {
+				x: 640/4-32,
+				y: 480-64,
+			},
+			up: {
+				x: 640/4+32,
+				y: 480-64,
+			},
+			right: {
+				x: 640/4+32+64,
+				y: 480-64,
+			},
+		},
+		right: {
+			left: {
+				x: 640*3/4-32-64,
+				y: 480-64,
+			},
+			down: {
+				x: 640*3/4-32,
+				y: 480-64,
+			},
+			up: {
+				x: 640*3/4+32,
+				y: 480-64,
+			},
+			right: {
+				x: 640*3/4+32+64,
+				y: 480-64,
+			},
+		}
+	}
+}
+
 ini_open("config.ini")
 global.controls = {
 	left: ini_read_real("Controls","left",ord("A")),

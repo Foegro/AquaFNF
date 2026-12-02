@@ -58,3 +58,5 @@ text = localize([
 	"accuracy",
 	"misses",
 ])
+
+arrow_pos = variable_clone(global.base_note_pos[$(global.downscroll ? "downscroll" : "upscroll")])
