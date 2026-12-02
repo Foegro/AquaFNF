@@ -4,5 +4,6 @@ function json_read(json){
 	while (!file_text_eof(file)) {
 		str += file_text_readln(file)
 	}
+	file_text_close(file)
 	return json_parse(str)
 }
