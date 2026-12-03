@@ -101,4 +101,7 @@ global.controls = {
 	up: ini_read_real("Controls","up",ord("W")),
 	right: ini_read_real("Controls","right",ord("D"))
 }
+global.downscroll = ini_read_real("Gameplay","downscroll",false)
+global.right_side = ini_read_real("Gameplay","right_side",false)
+global.botplay = ini_read_real("Gameplay","botplay",false)
 ini_close()

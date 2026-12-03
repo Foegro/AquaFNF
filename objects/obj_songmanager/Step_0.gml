@@ -2,10 +2,17 @@ visual_hp = lerp(visual_hp,hp,0.1)
 for (var i = 0; i < array_length(arrows); i++) {
 	var arrow = arrows[i]
 	arrow.distance -= delta_time/1000000
+	//Todo: Fix long arrows on enemy side and on botplay
 	if (arrow.side == sides.enemy) {
 		if (arrow.distance <= 0) {
 			array_delete(arrows,i,1)
 			enemy.move(arrow.dir)
+			i--
+		}
+	} else if (global.botplay) {
+		if (arrow.distance <= 0) {
+			array_delete(arrows,i,1)
+			player.move(arrow.dir)
 			i--
 		}
 	} else {
